@@ -1,4 +1,4 @@
--- Create measures in Power BI after importing Cleaned_Superstore.csv
+-- DAX measures for the Superstore Power BI report (table: Cleaned_Superstore)
 Total Sales = SUM(Cleaned_Superstore[Sales])
 Total Profit = SUM(Cleaned_Superstore[Profit])
 Total Orders = DISTINCTCOUNT(Cleaned_Superstore[Order_ID])
