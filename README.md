@@ -54,7 +54,7 @@ Excel, MySQL 8.0+, Python (Pandas, NumPy), Matplotlib, Seaborn and Power BI (DAX
 ## Key insights and recommendations
 | Finding | Evidence | Recommendation |
 |---|---|---|
-| Heavy discounts destroy profit | Lines discounted above 20% lost $135K in total; above 40% the margin is −77% | Cap standard discounts at 20% and require approval above that |
+| Heavy discounts destroy profit | Lines discounted above 20% lost $135K in total; at 45–80% discount, total profit ÷ total sales is −77% | Cap standard discounts at 20% and require approval above that |
 | Furniture barely breaks even | 2.5% margin vs 17% for Technology and Office Supplies; Tables (−$17.7K) and Bookcases (−$3.5K) lose money | Review pricing and discounting on Tables and Bookcases before promoting them |
 | Central region lags | 7.9% margin vs 14.9% in the West | Investigate Central's discounting and product mix |
 | A few states drive losses | Texas (−$25.7K, average discount 37%), Ohio (−$17.0K), Pennsylvania (−$15.6K) and Illinois (−$12.6K) | Set state-level discount limits and track profit, not just sales |
