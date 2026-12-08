@@ -1,6 +1,6 @@
 # E-Commerce Business Performance Analysis
 
-Beginner-friendly Business Analyst portfolio case study using the uploaded Sample Superstore dataset.
+End-to-end business performance analysis of 9,994 Superstore order lines (2014–2017) using Excel, SQL, Python and Power BI, covering sales, profit, discounting, regions and customers.
 
 ## Dataset profile
 - Rows after exact-duplicate removal: 9,994
