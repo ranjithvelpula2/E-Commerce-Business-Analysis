@@ -3,6 +3,7 @@
 End-to-end business performance analysis of 9,994 Superstore order lines (2014–2017) using Excel, SQL, Python and Power BI, covering sales, profit, discounting, regions and customers.
 
 ## Dataset profile
+- Source: Sample – Superstore, a public sample dataset of US retail orders originally published by Tableau
 - Rows after exact-duplicate removal: 9,994
 - Original columns: 21
 - Distinct orders: 5,009
@@ -49,6 +50,16 @@ Excel, MySQL 8.0+, Python (Pandas, NumPy), Matplotlib, Seaborn and Power BI (DAX
 | Profit Margin | 12.47% |
 | Average Discount | 15.62% |
 | Loss-Making Line Items | 1,871 |
+
+## Key insights and recommendations
+| Finding | Evidence | Recommendation |
+|---|---|---|
+| Heavy discounts destroy profit | Lines discounted above 20% lost $135K in total; above 40% the margin is −77% | Cap standard discounts at 20% and require approval above that |
+| Furniture barely breaks even | 2.5% margin vs 17% for Technology and Office Supplies; Tables (−$17.7K) and Bookcases (−$3.5K) lose money | Review pricing and discounting on Tables and Bookcases before promoting them |
+| Central region lags | 7.9% margin vs 14.9% in the West | Investigate Central's discounting and product mix |
+| A few states drive losses | Texas (−$25.7K, average discount 37%), Ohio (−$17.0K), Pennsylvania (−$15.6K) and Illinois (−$12.6K) | Set state-level discount limits and track profit, not just sales |
+| Sales peak in the autumn | September, November and December are the three highest-sales months | Plan stock and staffing ahead of Q4 |
+| Standard Class is slowest to ship | 5.0 days from order to shipment vs 2.2 days for First Class | Show realistic dispatch times at checkout |
 
 ## Important notes
 - Each row is an order line. Count orders with distinct Order_ID, not row count.

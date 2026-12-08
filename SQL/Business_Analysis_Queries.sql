@@ -47,7 +47,7 @@ SELECT Order_Year, COUNT(DISTINCT Order_ID) AS orders FROM superstore GROUP BY O
 SELECT Ship_Mode, COUNT(DISTINCT Order_ID) AS orders, AVG(Shipping_Days) AS avg_shipping_days, SUM(Sales) AS sales FROM superstore GROUP BY Ship_Mode ORDER BY orders DESC;
 
 -- 16 Discount bands
-SELECT CASE WHEN Discount=0 THEN 'No discount' WHEN Discount<=0.2 THEN '1-20%' WHEN Discount<=0.4 THEN '21-40%' ELSE 'Above 40%' END AS discount_band, COUNT(*) AS lines, SUM(Sales) AS sales, SUM(Profit) AS profit FROM superstore GROUP BY discount_band;
+SELECT CASE WHEN Discount=0 THEN 'No discount' WHEN Discount<=0.2 THEN '1-20%' WHEN Discount<=0.4 THEN '21-40%' ELSE 'Above 40%' END AS discount_band, COUNT(*) AS line_items, SUM(Sales) AS sales, SUM(Profit) AS profit FROM superstore GROUP BY discount_band;
 
 -- 17 Discount profitability
 SELECT Discount, COUNT(*) AS line_items, SUM(Sales) AS sales, SUM(Profit) AS profit FROM superstore GROUP BY Discount ORDER BY Discount;
