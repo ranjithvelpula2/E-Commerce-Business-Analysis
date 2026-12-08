@@ -20,7 +20,7 @@ Excel, MySQL 8.0+, Python (Pandas, NumPy), Matplotlib, Seaborn and Power BI (DAX
 ├── Python/                Ecommerce_Business_Analysis.ipynb
 ├── SQL/                   Database creation, data quality checks, 30 business queries
 ├── Excel/                 Data_Validation_and_Cleaning.xlsx
-├── PowerBI/               DAX measures for the Power BI report
+├── PowerBI/               Power BI report (.pbix), DAX measures and page screenshots
 ├── Documents/             Business requirements and insights report
 ├── Visuals/               Charts exported from the notebook
 └── requirements.txt
@@ -29,11 +29,14 @@ Excel, MySQL 8.0+, Python (Pandas, NumPy), Matplotlib, Seaborn and Power BI (DAX
 ## Power BI
 **DAX measures** (`PowerBI/DAX_Measures.dax`): Total Sales, Total Profit, Total Orders, Total Customers, Units Sold, Average Order Value, Profit Margin, Average Discount, Average Shipping Days and Loss-Making Line Items.
 
-**Report pages**
-1. Executive Overview: KPI cards, monthly sales trend and sales by category
-2. Product Performance: sales and profit by sub-category, with a product table
-3. Customer & Regional Insights: region and segment performance
-4. Discount & Shipping: discount vs profit, and shipping days by ship mode
+**Report** (`PowerBI/Superstore_Sales_Dashboard.pbix`), built in Power BI Desktop on `Cleaned_Superstore.csv`:
+1. **Executive Overview:** KPI cards, monthly sales and profit trend, sales by customer segment, and sales and profit by region and category, with Year and Region slicers
+2. **Category and Product:** profit by sub-category, average discount vs profit margin by sub-category, and the products with the biggest losses
+3. **Regional and Customer:** regional summary, sales by state, sales and profit by segment, average shipping days by ship mode, and top customers by sales
+
+![Executive Overview](PowerBI/Screenshots/01_Executive_Overview.png)
+![Category and Product](PowerBI/Screenshots/02_Category_and_Product.png)
+![Regional and Customer](PowerBI/Screenshots/03_Regional_and_Customer.png)
 
 **Key results (whole dataset)**
 | Measure | Result |
